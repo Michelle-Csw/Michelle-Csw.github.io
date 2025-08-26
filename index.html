@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="en"><head><meta name="x-poe-datastore-behavior" content="local_only"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michelle - CPA &amp; Data Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE',
+                        'light-bg': '#FFFFFF',
+                        'dark-bg': '#181818'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .skill-bar {
+            height: 8px;
+            background: linear-gradient(90deg, #5D5CDE 0%, #8B8AFE 100%);
+            border-radius: 4px;
+            transition: width 1s ease;
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(93, 92, 222, 0.1);
+        }
+    </style>
+<script src="https://puc.poecdn.net/authenticated_preview_page/syncedState.bd4eeeb8e8e02052ee92.js"></script></head>
+<body class="bg-light-bg dark:bg-dark-bg text-gray-900 dark:text-gray-100 smooth-scroll">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-light-bg/80 dark:bg-dark-bg/80 backdrop-blur-sm z-50 border-b border-gray-200 dark:border-gray-700">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-primary">Michelle</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="#about" class="hover:text-primary transition-colors duration-300">About</a>
+                    <a href="#skills" class="hover:text-primary transition-colors duration-300">Skills</a>
+                    <a href="#projects" class="hover:text-primary transition-colors duration-300">Projects</a>
+                    <a href="#contact" class="hover:text-primary transition-colors duration-300">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="#about" class="hover:text-primary transition-colors duration-300">About</a>
+                    <a href="#skills" class="hover:text-primary transition-colors duration-300">Skills</a>
+                    <a href="#projects" class="hover:text-primary transition-colors duration-300">Projects</a>
+                    <a href="#contact" class="hover:text-primary transition-colors duration-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 pb-16 min-h-screen flex items-center">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center fade-in">
+                <div class="mb-8">
+                    <div class="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-primary to-purple-600 rounded-full flex items-center justify-center text-4xl text-white font-bold">
+                        M
+                    </div>
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    Hi, I'm <span class="text-primary">Michelle</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8">
+                    CPA &amp; Data Analyst from Hong Kong
+                </p>
+                <p class="text-lg text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">
+                    Passionate about transforming financial data into actionable insights. 
+                    Seeking opportunities as a Business Data Analyst or Financial Data Analyst.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#projects" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-primary/90 transition-colors duration-300 inline-flex items-center justify-center">
+                        <i class="fas fa-briefcase mr-2"></i>
+                        View My Work
+                    </a>
+                    <a href="#contact" class="border-2 border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-colors duration-300 inline-flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2"></i>
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16 fade-in">About Me</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in">
+                        <div class="bg-gradient-to-br from-primary to-purple-600 rounded-2xl p-8 text-white">
+                            <div class="text-center">
+                                <div class="w-24 h-24 mx-auto mb-4 bg-white/20 rounded-full flex items-center justify-center text-2xl font-bold">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-2">Professional Background</h3>
+                                <p class="text-lg opacity-90">Certified Public Accountant</p>
+                                <p class="text-sm opacity-75">Hong Kong</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-6 text-primary">My Journey</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
+                            As a Certified Public Accountant in Hong Kong, I've developed a strong foundation in financial analysis and reporting. 
+                            My passion for data-driven decision making has led me to expand my expertise into data analytics and visualization.
+                        </p>
+                        <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                            I'm actively seeking opportunities to transition into business data analysis or financial data analysis roles, 
+                            where I can combine my accounting expertise with modern data analysis tools to drive business insights.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">Financial Analysis</span>
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">Data Visualization</span>
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">Business Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16 fade-in">Technical Skills</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-8 text-primary">Programming &amp; Analytics</h3>
+                        <div class="space-y-6">
+                            <div class="skill-item">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold">Python</span>
+                                    <span class="text-primary">85%</span>
+                                </div>
+                                <div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="skill-bar w-0" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold">Excel</span>
+                                    <span class="text-primary">95%</span>
+                                </div>
+                                <div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="skill-bar w-0" data-width="95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-8 text-primary">Visualization &amp; BI</h3>
+                        <div class="space-y-6">
+                            <div class="skill-item">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold">Power BI</span>
+                                    <span class="text-primary">80%</span>
+                                </div>
+                                <div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="skill-bar w-0" data-width="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-semibold">Financial Modeling</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="skill-bar w-0" data-width="90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 fade-in">
+                    <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
+                        <i class="fab fa-python text-4xl text-primary mb-3"></i>
+                        <p class="font-semibold">Python</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
+                        <i class="fas fa-file-excel text-4xl text-green-600 mb-3"></i>
+                        <p class="font-semibold">Excel</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
+                        <i class="fas fa-chart-bar text-4xl text-yellow-500 mb-3"></i>
+                        <p class="font-semibold">Power BI</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
+                        <i class="fas fa-chart-line text-4xl text-blue-500 mb-3"></i>
+                        <p class="font-semibold">Analytics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16 fade-in">Featured Projects</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-card bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg fade-in">
+                        <div class="mb-6">
+                            <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                                <i class="fas fa-chart-line text-2xl text-primary"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Stock Price Analysis</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">
+                                Comprehensive analysis of stock prices using Python and YFinance library. 
+                                Built data collection pipelines and performed technical analysis with visualization.
+                            </p>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-semibold mb-3">Technologies Used:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 px-3 py-1 rounded-full text-sm">YFinance</span>
+                                <span class="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-3 py-1 rounded-full text-sm">Pandas</span>
+                                <span class="bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 px-3 py-1 rounded-full text-sm">Matplotlib</span>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">Data Analysis Project</span>
+                                <button class="text-primary hover:text-primary/80 font-semibold">
+                                    <i class="fas fa-external-link-alt mr-1"></i>
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg fade-in">
+                        <div class="mb-6">
+                            <div class="w-16 h-16 bg-green-100 dark:bg-green-900 rounded-xl flex items-center justify-center mb-4">
+                                <i class="fas fa-globe text-2xl text-green-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Weather Data Analysis</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">
+                                API Data Analysis Project investigating global warming and weather trends in Hong Kong from 1990 to 2025. 
+                                Used Meteo API library to collect and analyze temperature data over 35 years.
+                            </p>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-semibold mb-3">Technologies Used:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 px-3 py-1 rounded-full text-sm">Meteo API</span>
+                                <span class="bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 px-3 py-1 rounded-full text-sm">Jupyter Notebook</span>
+                                <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-3 py-1 rounded-full text-sm">Data Analysis</span>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">Climate Data Analysis • Hong Kong</span>
+                                <a href="https://github.com/Michelle-Csw/Weather-Data-Analysis/" target="_blank" class="text-primary hover:text-primary/80 font-semibold transition-colors duration-300">
+                                    <i class="fab fa-github mr-1"></i>
+                                    View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16 fade-in">Let's Connect</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="fade-in">
+                        <h3 class="text-2xl font-bold mb-6 text-primary">Get In Touch</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                            I'm actively seeking opportunities in business data analysis and financial data analysis. 
+                            Feel free to reach out if you'd like to discuss potential collaborations or job opportunities.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-primary w-6"></i>
+                                <span class="ml-3">Hong Kong</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-briefcase text-primary w-6"></i>
+                                <span class="ml-3">Open to Business &amp; Financial Data Analyst roles</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-certificate text-primary w-6"></i>
+                                <span class="ml-3">Certified Public Accountant (CPA)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="bg-gradient-to-br from-primary/5 to-purple-500/5 dark:from-primary/10 dark:to-purple-500/10 rounded-2xl p-8">
+                            <h4 class="text-xl font-bold mb-6">Ready to collaborate?</h4>
+                            <p class="text-gray-600 dark:text-gray-300 mb-6">
+                                I'm always interested in discussing new opportunities and projects. 
+                                Let's connect and explore how my analytical skills can benefit your organization.
+                            </p>
+                            <div class="space-y-4">
+                                <button class="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-primary/90 transition-colors duration-300 flex items-center justify-center">
+                                    <i class="fas fa-envelope mr-2"></i>
+                                    Send Email
+                                </button>
+                                <button class="w-full border-2 border-primary text-primary py-3 px-6 rounded-lg hover:bg-primary hover:text-white transition-colors duration-300 flex items-center justify-center">
+                                    <i class="fab fa-linkedin mr-2"></i>
+                                    Connect on LinkedIn
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="text-2xl font-bold text-primary mb-4">Michelle</div>
+                <p class="text-gray-400 mb-6">CPA &amp; Data Analyst | Hong Kong</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                        <i class="fab fa-github text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-500 text-sm">
+                    © 2024 Michelle. Designed with passion for data and analytics.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode support
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Animate skill bars
+                    if (entry.target.classList.contains('fade-in')) {
+                        const skillBars = entry.target.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            setTimeout(() => {
+                                bar.style.width = bar.dataset.width;
+                            }, 300);
+                        });
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add active nav link highlighting
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('text-primary');
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
